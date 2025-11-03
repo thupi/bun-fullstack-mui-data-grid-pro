@@ -1,21 +1,18 @@
-# bun-react-template
+# Bundle error when using bun fullstack server
 
-To install dependencies:
+## Error
+TypeError: null is not an object (evaluating 'import_useGridTreeDataPreProcessors2.useGridTreeDataPreProcessors')
 
-```bash
-bun install
+## Details
+
 ```
-
-To start a development server:
-
-```bash
-bun dev
+export { dataSourceStateInitializer } from "../hooks/features/dataSource/useGridDataSourcePro.js";
+export { useGridDataSourceBasePro } from "../hooks/features/dataSource/useGridDataSourceBasePro.js";
+export { gridDataSourceErrorSelector, gridDataSourceLoadingIdSelector } from "../hooks/features/dataSource/gridDataSourceSelector.js";
+export { getGroupKeys } from "../hooks/features/dataSource/utils.js";
+export { createRowTree } from "../utils/tree/createRowTree.js";
 ```
+at node_modules/@mui/x-data-grid-pro/esm/internals/index.js:30:39
 
-To run for production:
-
-```bash
-bun start
-```
-
-This project was created using `bun init` in bun v1.3.1. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+## Image
+![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://i.imgur.com/IPw4NUg.jpeg)
